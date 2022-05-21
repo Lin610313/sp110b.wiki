@@ -32,6 +32,26 @@ user@DESKTOP-96FRN6B MINGW64 /d/pmedia/陳鍾誠/課程/系統程式/02-gcc/01-b
 $ ./sum
 sum(10)=55
 ```
+## -c
+```
+-c 只編譯不連結用小寫
+```
+## linux
+```
+使用linux較長是以遠端登入為主，較少使用視窗
+```
+## gdb
+```
+gdb為文字視窗的除錯程式
 
+r==run
+n=next
+b=break
+```
+## 目地檔
+```
+linux中的格式為elf
+window中的格式為pecoff
+```
 
 
