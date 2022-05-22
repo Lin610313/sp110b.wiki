@@ -8,3 +8,9 @@ C語言盡量不用malloc，外部分配，內部當作已分配
 ```
 CPU0=ALU+暫存器+控制單元
 ```
+![error](https://github.com/Lin610313/sp110b/blob/master/00.png)
+
+## IA32指令
+```
+指令的參數通常可以是參數或記憶體，具有多種組合形式
+```
