@@ -9,3 +9,10 @@ LLVM是一套[編譯器]，以[C++]寫成，包含一系列模組化的編譯器
  ![error](https://github.com/Lin610313/sp110b/blob/master/%E8%9E%A2%E5%B9%95%E6%93%B7%E5%8F%96%E7%95%AB%E9%9D%A2%202022-05-25%20153936.png)
 
 
+
+
+### [作業1](https://github.com/Lin610313/sp110b/wiki/work1.md)
+
+
+
+
