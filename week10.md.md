@@ -22,3 +22,15 @@ PicoLisp is. I think that [Paul Graham](https://twitter.com/paulg)'s wonderful e
 PicoLisp implementation is tied to POSIX/Linux and gcc more tightly that I'd like. Just like, "yes it works on Windows 98 and on Windows NT" is not reasonably acceptable when it comes to portablity; "WORKS" on POSIX is not sufficient in my opinion :) My goal is to have nothing more than vanilla C as a dependency - I say vanilla C to imply that C with very straight forward assembly. PicoLisp also uses a number of space optimization techniques that I feel make it harder to understand the code and dependent on aligned allocations.
 ```
 
+```
+integers, symbols, cons cells,
+global variables,
+lexically-scoped local variables,
+closures,
+if conditional,
+primitive functions, such as +, =, <, or list,
+user-defined functions,
+a macro system,
+and a copying garbage collector.
+```
+
