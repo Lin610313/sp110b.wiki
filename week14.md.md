@@ -11,6 +11,7 @@ $ gcc chat.c -o chat
 User 0
 
 ```
+```
 mac020:02-fifo mac020$ ./chat 0
 hi
 receive: hello
@@ -22,5 +23,5 @@ receive: and you?
 nice
 ^C
 ```
-```
+
 
