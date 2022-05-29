@@ -24,4 +24,17 @@ nice
 ^C
 ```
 
+## User 1
 
+```
+mac020:02-fifo mac020$ ./chat 1
+receive: hi
+hello
+receive: i am snoopy
+i am ccc
+receive: how are you ?
+not bad!
+and you?
+receive: nice
+^C
+```
