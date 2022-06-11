@@ -50,4 +50,4 @@ a(1, "hello world", (b, c) => {
 
 [toy-lang playground](https://openhome.cc/zh-tw/toy-lang/playground/)
 
-[夢想蘋果快樂](https://github.com/dreamapplehappy/js-trailing-closure-toy-compiler)
+[github夢想蘋果快樂](https://github.com/dreamapplehappy/js-trailing-closure-toy-compiler)
